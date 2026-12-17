@@ -1,13 +1,13 @@
 ### Nicolás Hinrichs
-Researcher @ MPI CBS | [nicolashinrichs.de](https://www.nicolashinrichs.de)
+Chief Scientist @ [Eigenify](https://www.eigenify.com/) | Postdoctoral Researcher @ MPI CBS | [nicolashinrichs.de](https://nicolashinrichs.de)
 
-Investigating the behavioral and neurobiological correlates of intersubjective alliance. My work bridges cognitive neuroscience, active inference, and information geometry to model shared intelligence in agential systems.
+I develop geometric hyperscanning, which treats interacting brains as one time-varying network and describes its reorganisation with discrete curvature and information geometry. I study the behavioural and neurobiological correlates of intersubjective alliance and of mental health interventions, and model how collective priors and affect drive shared intelligence in agential systems.
 
 **Current focus**
-- **HyPhi(Φ):** developing a custom pipeline to model inter-brain networks via information geometry.
-- **Geometric Hyperscanning:** mapping how collective priors and affect drive shared intelligence.
-- **Applied Neuroscience:** advising AI-driven product and medtech ventures on embodied cognition.
+- **HyPhi(Φ):** developing a custom pipeline to model brain networks via information geometry.
+- **AI for R&D:** at Eigenify, from AI alignment to applications such as drug discovery and brain-computer interfaces (BCIs).
+- **Theory:** the information geometry of planning as inference, active inference as a convex Markov decision process, and optimal transport in travelling waves.
 
 Open to collaborations on the [HyPhi(Φ) pipeline](https://github.com/nicolashinrichs/HyPhi), collective intelligence, and multi-agent neuroscience. 
 
-📫 Contact me at [hinrichsn@cbs.mpg.de](mailto:hinrichsn@cbs.mpg.de).
+📫 Contact: [nicolashinrichs.de/contact](https://nicolashinrichs.de/contact)
