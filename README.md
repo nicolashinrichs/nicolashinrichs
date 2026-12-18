@@ -1,5 +1,5 @@
 ### Nicolás Hinrichs
-Chief Scientist @ [Eigenify](https://www.eigenify.com/) | Postdoctoral Researcher @ MPI CBS | [nicolashinrichs.de](https://nicolashinrichs.de)
+Chief Scientist @ [Eigenify](https://www.eigenify.com/) | Postdoctoral Researcher @ [MPI CBS](https://www.cbs.mpg.de/en), [Neural Data Science and Statistical Computing](https://www.cbs.mpg.de/methods-and-development-groups/neural-data-science-and-statistical-computing) | [nicolashinrichs.de](https://nicolashinrichs.de)
 
 I develop geometric hyperscanning, which treats interacting brains as one time-varying network and describes its reorganisation with discrete curvature and information geometry. I study the behavioural and neurobiological correlates of intersubjective alliance and of mental health interventions, and model how collective priors and affect drive shared intelligence in agential systems.
 
